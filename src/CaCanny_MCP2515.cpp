@@ -6,6 +6,7 @@
  */
 
 #include "CaCanny_config.hh"
+#include "CaCanny_MCP2515.hh"
 
 #if ENABLE_MCP2515_Adafruit
 #include <Adafruit_MCP2515.h>
@@ -13,8 +14,6 @@
 #if ENABLE_MCP2515_autowp
 #include <mcp2515.h>
 #endif
-
-#include "CaCanny_MCP2515.hh"
 
 using namespace CaCanny;
 

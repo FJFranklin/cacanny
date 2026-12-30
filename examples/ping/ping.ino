@@ -5,8 +5,6 @@
  * Open Source under the MIT License - see LICENSE in the project's root folder
  */
 
-#include "CaCanny_config.hh"
-
 /* ESP32 WIRING PINS
  */
 #define CAN_TX_PIN 21

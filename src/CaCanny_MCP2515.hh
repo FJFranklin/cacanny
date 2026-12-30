@@ -8,6 +8,7 @@
 #ifndef CaCanny_MCP2515_hh
 #define CaCanny_MCP2515_hh
 
+#include "CaCanny_config.hh"
 #include "CaCanny_Base.hh"
 
 #if ENABLE_MCP2515_Adafruit
